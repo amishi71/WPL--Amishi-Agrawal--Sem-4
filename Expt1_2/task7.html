@@ -1,0 +1,98 @@
+# task7.html
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Commodity Gallery</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f6f6f6;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: #7a3b2e;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        main {
+            background-color: white;
+            width: 80%;
+            margin: 20px auto;
+            padding: 20px;
+            border: 1px solid #ccc;
+            text-align: center;
+        }
+
+        h2 {
+            color: #7a3b2e;
+        }
+
+        .gallery div {
+            display: inline-block;
+            margin: 15px;
+        }
+
+        .gallery img {
+            border: 1px solid #999;
+        }
+
+        .gallery p {
+            margin-top: 5px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Commodity Gallery</h1>
+    </header>
+
+    <main>
+        <h2>Ration Commodities</h2>
+
+        <div class="gallery">
+
+            <div>
+                <img src="rice.jpg" alt="Rice commodity" usemap="#riceMap" width="200">
+                <p>Rice</p>
+            </div>
+
+            <div>
+                <img src="wheat.jpg" alt="Wheat commodity" usemap="#wheatMap" width="200">
+                <p>Wheat</p>
+            </div>
+
+            <div>
+                <img src="sugar.jpg" alt="Sugar commodity" usemap="#sugarMap" width="200">
+                <p>Sugar</p>
+            </div>
+
+        </div>
+
+
+        <map name="riceMap">
+            <area shape="rect" coords="0,0,200,200" href="stock-list.html" alt="Rice details">
+        </map>
+
+        <map name="wheatMap">
+            <area shape="rect" coords="0,0,200,200" href="stock-list.html" alt="Wheat details">
+        </map>
+
+        <map name="sugarMap">
+            <area shape="rect" coords="0,0,200,200" href="stock-list.html" alt="Sugar details">
+        </map>
+
+    </main>
+
+</body>
+
+</html>

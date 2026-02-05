@@ -1,0 +1,100 @@
+# task2.html
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop Information Card</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f7f5f2;
+        }
+
+        header {
+            background-color: #355f3b;
+            color: white;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #dfe6dc;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #1f2d1f;
+            margin: 0 10px;
+            font-weight: bold;
+        }
+
+        main {
+            background-color: white;
+            width: 60%;
+            margin: 30px auto;
+            padding: 25px;
+            border: 1px solid #bbb;
+        }
+
+        h2 {
+            text-align: center;
+            color: #355f3b;
+            margin-bottom: 25px;
+        }
+
+        .info-row {
+            margin-bottom: 12px;
+        }
+
+        .status-active {
+            color: green;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Public Distribution System</h1>
+    </header>
+
+    <nav>
+        <a href="index.html">Dashboard</a>
+        <a href="stock-list.html">Stock</a>
+        <a href="beneficiary-category.html">Beneficiaries</a>
+        <a href="distribution-table.html">Distribution</a>
+        <a href="important-links.html">Reports</a>
+    </nav>
+
+    <main>
+        <h2>Ration Shop Information</h2>
+
+        <div class="info-row">
+            <strong>Shop ID:</strong> RS-1023
+        </div>
+
+        <div class="info-row">
+            <strong>Shop Owner Name:</strong> Ms. Alice Campbell
+        </div>
+
+        <div class="info-row">
+            <strong>Area:</strong> Central Market Zone
+        </div>
+
+        <div class="info-row">
+            <strong>Shop Status:</strong>
+            <span class="status-active">Active</span>
+            <em>(Operational and serving beneficiaries)</em>
+        </div>
+    </main>
+
+</body>
+
+</html>

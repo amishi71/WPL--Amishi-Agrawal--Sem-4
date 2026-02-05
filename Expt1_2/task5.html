@@ -1,0 +1,105 @@
+# task5.html
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Beneficiary Registration</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: #4b2e2e;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        main {
+            background-color: white;
+            width: 60%;
+            margin: 20px auto;
+            padding: 20px;
+            border: 1px solid #ccc;
+        }
+
+        h2 {
+            text-align: center;
+            color: #4b2e2e;
+        }
+
+        label {
+            font-weight: bold;
+        }
+
+        input,
+        select,
+        textarea {
+            width: 100%;
+            padding: 6px;
+            margin-top: 5px;
+        }
+
+        textarea {
+            height: 60px;
+        }
+
+        .btn {
+            background-color: #4b2e2e;
+            color: white;
+            padding: 8px 15px;
+            border: none;
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            background-color: #6b3f3f;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Beneficiary Registration</h1>
+    </header>
+
+    <main>
+        <h2>Register New Beneficiary</h2>
+
+        <form action="#" method="post">
+
+            <label for="name">Name:</label><br>
+            <input type="text" id="name" name="name" required><br><br>
+
+            <label for="ration">Ration Card Number:</label><br>
+            <input type="text" id="ration" name="ration_card" required><br><br>
+
+            <label for="family">Family Size:</label><br>
+            <input type="number" id="family" name="family_size" required><br><br>
+
+            <label for="category">Category:</label><br>
+            <select id="category" name="category" required>
+                <option value="">--Select Category--</option>
+                <option>APL</option>
+                <option>BPL</option>
+                <option>Antyodaya</option>
+            </select><br><br>
+
+            <label for="address">Address:</label><br>
+            <textarea id="address" name="address" required></textarea><br><br>
+
+            <input type="submit" value="Register" class="btn">
+
+        </form>
+    </main>
+
+</body>
+
+</html>

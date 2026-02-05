@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.4">
+    <title>a71 – Cats</title>
+</head>
+<script>
+    console.log("Cats 101 loaded successfully.");
+    alert("Welcome to Cats 101. You are now being observed.");
+    // Link click logging
+    document.querySelectorAll("a").forEach(link => {
+        link.addEventListener("click", () => {
+            console.log("A human attempted to leave the page:", link.href);
+        });
+    });
+
+    // Audio interaction logging
+    const audio = document.querySelector("audio");
+    if (audio) {
+        audio.addEventListener("play", () => {
+            console.log("Hiss/meow audio has been unleashed.");
+        });
+        audio.addEventListener("pause", () => {
+            console.log("The cat has chosen silence.");
+        });
+    }
+
+    // GET form submission
+    const getForm = document.querySelector('form[method="GET"]');
+    if (getForm) {
+        getForm.addEventListener("submit", () => {
+            console.log("GET feedback submitted. Opinions have been noted (and ignored).");
+            alert("Thank you. The cat judges you silently.");
+        });
+    }
+
+    // POST form submission
+    const postForm = document.querySelector('form[method="POST"]');
+    if (postForm) {
+        postForm.addEventListener("submit", () => {
+            console.warn("POST feedback detected. Celebrity allegations incoming.");
+            alert("Your submission has disturbed The Cat.");
+        });
+    }
+
+    // Fun hover behavior for images
+    const img = document.querySelector("img");
+    if (img) {
+        img.addEventListener("mouseenter", () => {
+            console.log("Cat image hovered. Respectfully.");
+        });
+        img.addEventListener("mouseleave", () => {
+            console.log("You may stop staring now.");
+        });
+    }
+
+    // Debug easter egg
+    console.debug("If you can read this, the cat approves of your dev tools usage.");
+</script>
+
+<body style="background-color: #C7A07A;">
+
+    <p style="color: #6666ff">
+        It is a misconception in some quarters of the internet cat community that all domestic cats behave the same.
+        While many cats share common traits such as curiosity and aloofness, feline behavior varies widely depending on
+        breed, environment, and individual temperament.
+    </p>
+
+    <div style="background-color: #660033; color: white; padding: 6px;">
+        The precise habits of cats often vary by household. Feeding times, sleeping patterns, and social behavior may
+        align with the owner's schedule, the phases of the sun, or absolutely nothing at all.
+    </div>
+
+    <h4 style="color: rgb(51, 102, 0)">Also called: Out of context Wikipedia!</h4>
+    Hello, welcome to Cats 101<br><br>
+
+    <a href="https://en.wikipedia.org/wiki/Cat">Wikipedia: Cat</a>
+    <br><br>
+    <audio controls>
+        <source src="/Users/amishiagrawal/Downloads/hissing-meow-sound.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+    <h1>
+        DOMESTIC CATS
+    </h1>
+
+    <p>
+        The domestic cat (<em>Felis catus</em>) is a small, typically furry carnivorous mammal. Cats have lived
+        alongside
+        humans for thousands of years and are valued for companionship, pest control, and internet content creation.
+    </p>
+
+    <p>
+        The term <mark>cat person</mark> has been debated extensively. Some scholars argue it implies preference, while
+        others claim it merely acknowledges the inevitable gravitational pull cats exert on human households and
+        housemates.
+    </p>
+
+    <h5><del>ABSOLUTE DOG SUPREMACY</del></h5>
+
+    <h3>Origins of the Domestic Cat</h3>
+
+    <pre>
+<strong>The domestic cat</strong> is believed to have descended from the African wildcat.
+Early agricultural societies tolerated cats for their ability to control rodents.
+Eventually, cats tolerated humans in return.
+
+This relationship remains largely unchanged.
+    </pre>
+
+    <br><br>
+
+    <strong>Common Cat Behaviors</strong><br>
+    Main articles: Cat behavior, Cat communication<br>
+    See also: Zoomies, Loaf position
+
+    <p>
+        Cats often exhibit kneading, purring, stalking imaginary prey, and sitting on items of importance such as
+        keyboards.
+    </p>
+
+    <small>For many cat owners,</small>
+    these behaviors are considered normal and spiritually significant.
+
+    <p>
+        In multi-cat households, social hierarchies may form. In others, chaos reigns.
+    </p>
+
+    <p style="text-align:center">Sleep Cycle of a Cat</p>
+
+    <em>
+        Cats sleep an average of 12–16 hours per day.
+        <ins>This is not laziness.</ins>
+        It is tactical energy conservation.
+    </em>
+
+    <small>
+        Kittens and senior cats may sleep even longer, especially in sunbeams.
+    </small>
+
+    <mark>Feeding Time (Whenever the Cat Decides)</mark><br>
+
+    Following the <sup>introduction</sup> of scheduled feeding,
+    cats generally reject the concept and request food earlier.
+
+    <p>
+        Dry food, wet food, and food stolen from countertops all play important roles in feline culture.
+    </p>
+
+    <hr>
+
+    <h3>
+        <center>Seasonal Shedding (Always)</center>
+        Main article: Cat coat
+        <br>
+        Cats shed year-round, with increased shedding during seasonal changes.
+        Hair will appear on clothing regardless of color choice.
+    </h3>
+
+    <blockquote>
+        “Cats choose us; we don’t own them.”
+    </blockquote>
+
+    <i>
+        Some authorities claim cats domesticated humans, not the other way around.
+    </i>
+
+    <br><br>
+
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Cat03.jpg/320px-Cat03.jpg"
+        alt="A domestic cat observing its surroundings" width="320" height="240">
+
+    <br><i>
+        "say hello to a pb&j formatting scheme"
+    </i>
+
+    <br><br>
+
+    <iframe src="index.html" style="border: 19px solid pink;"></iframe>
+
+    <style>
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th,
+        td {
+            border: 1px solid black;
+            padding: 6px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #e6d2b5;
+        }
+
+        caption {
+            font-weight: bold;
+            margin-bottom: 8px;
+        }
+    </style>
+    <div style="
+    width: 250px;
+    height: 120px;
+    background-color:  pale purple;
+    color: black;
+    border: 1px solid orange;
+    padding: 15px;
+    margin: 20px;
+    text-align: center;
+">
+        Styled DIV
+    </div>
+
+
+    <table>
+        <caption>Felis catus (Domestic Cat) Breeds</caption>
+        <thead>
+            <tr>
+                <th>Common Name</th>
+                <th>Breed</th>
+                <th>Origin</th>
+                <th>Body Type</th>
+                <th>Coat / Trait</th>
+                <th>Recognition</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Domestic Cat</td>
+                <td>Abyssinian</td>
+                <td>Uncertain (named after Abyssinia)</td>
+                <td>Moderate</td>
+                <td>Ticked tabby</td>
+                <td>American Cat Association</td>
+            </tr>
+            <tr>
+                <td>Domestic Cat</td>
+                <td>American Wirehair</td>
+                <td>United States</td>
+                <td>Moderate</td>
+                <td>Curly, wiry coat</td>
+                <td>Recognized</td>
+            </tr>
+            <tr>
+                <td>House Cat</td>
+                <td>Aegean</td>
+                <td>Greece</td>
+                <td>Cobby</td>
+                <td>Natural breed</td>
+                <td>Mutation-based</td>
+            </tr>
+            <tr>
+                <td>Domestic Cat</td>
+                <td>Manx</td>
+                <td>Isle of Man</td>
+                <td>Cobby</td>
+                <td>Shortened or absent tail</td>
+                <td>Natural mutation</td>
+            </tr>
+            <tr>
+                <td>Domestic Cat</td>
+                <td>Rex (group)</td>
+                <td>Various</td>
+                <td>Varies</td>
+                <td>Curly-coated breeds</td>
+                <td>Multiple associations</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <br><br>
+    <p>This feedback form uses GET:</p>
+
+    <form action="Script URL" method="GET" target="_blank">
+        <label for="feedback">Leave your feedback about people who look like cats:</label><br>
+
+        <textarea id="feedback" name="feedback" rows="4" cols="50" placeholder="aditya is a cat
+sara is a cat
+lakshmi is a cat
+everyone is a cat!!!"></textarea>
+        <br><br>
+
+        <input type="submit" value="Submit Feedback">
+    </form>
+
+
+    <br><br>
+
+    <p>This feedback form uses POST:</p>
+
+    <form action="Script URL" method="POST" target="_blank">
+        <label for="feedback">Leave your feedback about celebrities who look like rats:</label><br>
+
+        <textarea id="feedback" name="feedback" rows="4" cols="50" placeholder="timothee chalamet"></textarea>
+        <br><br>
+
+        <input type="submit" value="Submit Feedback">
+    </form>
+
+    <script>
+        // declaring variables
+        let animal = "Cat";
+        let scientificName = "Felis catus";
+        let sleepHours = "12–16";
+
+        // method 1: string concat
+        let answer1 = "Animal: " + animal + ", Scientific name: " + scientificName;
+        console.log(answer1);
+
+        // method 2: template
+        let answer2 = `Cats sleep for ${sleepHours} hours per day`;
+        console.log(answer2);
+
+        console.log("Question: Are cats lazy?");
+        console.log("Answer: No. Cats practice tactical energy conservation.");
+    </script>
+
+
+</body>
+
+</html>
